@@ -14,7 +14,7 @@ app.get('/', async (req, res) => {
   try {
     await sql.connect(config);
     const result = await sql.query('SELECT * FROM Clients');
-    let html = '<h1>Clients - MM Lab</h1><table border="1" cellpadding="8"><tr><th>Id</th><th>Nom</th><th>Ville</th><th>Date</th></tr>';
+    let html = '<h1>Clients - MM Lab  via githube </h1><table border="1" cellpadding="8"><tr><th>Id</th><th>Nom</th><th>Ville</th><th>Date</th></tr>';
     result.recordset.forEach(c => {
       html += `<tr><td>${c.Id}</td><td>${c.Nom}</td><td>${c.Ville}</td><td>${c.DateInscription}</td></tr>`;
     });
